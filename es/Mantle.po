@@ -21,27 +21,27 @@ msgstr "Inicia sesión para continuar."
 #. Key:	Api.AccountDeletedSignInAgain
 msgctxt "Mantle,Api.AccountDeletedSignInAgain"
 msgid "This account was deleted. Sign in again to start a new one."
-msgstr "Esta cuenta se ha eliminado. Inicia sesión de nuevo para crear una nueva."
+msgstr "Esta cuenta ha sido eliminada. Vuelve a iniciar sesión para crear otra."
 
 #. Key:	Api.AccountDeleted
 msgctxt "Mantle,Api.AccountDeleted"
 msgid "This account was deleted."
-msgstr "Esta cuenta se ha eliminado."
+msgstr "Esta cuenta ha sido eliminada y ya no está disponible."
 
 #. Key:	Api.Allocating
 msgctxt "Mantle,Api.Allocating"
 msgid "Your server is starting."
-msgstr "Tu servidor se está iniciando."
+msgstr "Arrancando el servidor... Por favor, espera."
 
 #. Key:	Api.AvatarNotApproved
 msgctxt "Mantle,Api.AvatarNotApproved"
 msgid "That avatar has not passed review."
-msgstr "Ese avatar no ha pasado la revisión."
+msgstr "Este avatar no cumple con nuestras normas. Por favor, elige otra imagen."
 
 #. Key:	Api.CannotBlockSelf
 msgctxt "Mantle,Api.CannotBlockSelf"
 msgid "You cannot block yourself."
-msgstr "No puedes bloquearte a ti mismo."
+msgstr "No es posible bloquearte a ti mismo."
 
 #. Key:	Api.InvalidJoinCredential
 msgctxt "Mantle,Api.InvalidJoinCredential"
@@ -56,107 +56,107 @@ msgstr "Ese artículo ha cambiado mientras lo editabas. Inténtalo de nuevo."
 #. Key:	Api.ItemDelisted
 msgctxt "Mantle,Api.ItemDelisted"
 msgid "A delisted item cannot be edited."
-msgstr "No se puede editar un artículo retirado de la lista."
+msgstr "Este artículo ya no está en la lista y no se puede editar."
 
 #. Key:	Api.ItemRetired
 msgctxt "Mantle,Api.ItemRetired"
 msgid "A retired item cannot be edited: the players who have it keep it as it is."
-msgstr "No se puede editar un artículo retirado: los jugadores que lo tienen lo conservan tal como está."
+msgstr "No puedes editar un objeto retirado. Los jugadores que ya lo tienen lo conservarán sin cambios."
 
 #. Key:	Api.ItemUnavailable
 msgctxt "Mantle,Api.ItemUnavailable"
 msgid "That item is not available."
-msgstr "Ese artículo no está disponible."
+msgstr "Este objeto no está disponible."
 
 #. Key:	Api.MessageBlocked
 msgctxt "Mantle,Api.MessageBlocked"
 msgid "That message was not sent because it breaks the chat rules."
-msgstr "Ese mensaje no se ha enviado porque incumple las normas del chat."
+msgstr "No se pudo enviar tu mensaje porque incumple las normas del chat."
 
 #. Key:	Api.MessageRateLimit
 msgctxt "Mantle,Api.MessageRateLimit"
 msgid "You are sending messages too quickly. Wait a moment and try again."
-msgstr "Estás enviando mensajes demasiado rápido. Espera un momento e inténtalo de nuevo."
+msgstr "Estás enviando mensajes demasiado rápido. Espera unos segundos e inténtalo de nuevo."
 
 #. Key:	Api.MessageTooLong
 msgctxt "Mantle,Api.MessageTooLong"
 msgid "Messages may be at most 500 characters."
-msgstr "Los mensajes pueden tener como máximo 500 caracteres."
+msgstr "El mensaje no puede superar los 500 caracteres."
 
 #. Key:	Api.EmptyMessage
 msgctxt "Mantle,Api.EmptyMessage"
 msgid "Write a message before sending."
-msgstr "Escribe un mensaje antes de enviarlo."
+msgstr "No puedes enviar un mensaje vacío. Escribe algo primero."
 
 #. Key:	Api.NotInSessionChat
 msgctxt "Mantle,Api.NotInSessionChat"
 msgid "Join that session before using its chat."
-msgstr "Únete a esa sesión antes de usar su chat."
+msgstr "Únete a la sesión para poder usar el chat."
 
 #. Key:	Api.NotSeated
 msgctxt "Mantle,Api.NotSeated"
 msgid "You are not in a live session of that place."
-msgstr "No estás en una sesión activa de ese mundo."
+msgstr "No estás en ninguna sesión activa de este mundo."
 
 #. Key:	Api.NotPublished
 msgctxt "Mantle,Api.NotPublished"
 msgid "That place has not been published."
-msgstr "Ese mundo no se ha publicado."
+msgstr "Este mundo aún no se ha publicado."
 
 #. Key:	Api.NoDraft
 msgctxt "Mantle,Api.NoDraft"
 msgid "Save your changes before publishing."
-msgstr "Guarda tus cambios antes de publicar."
+msgstr "Tienes cambios sin guardar. Guárdalos antes de publicar para incluirlos."
 
 #. Key:	Api.CouldNotLoadAccount
 msgctxt "Mantle,Api.CouldNotLoadAccount"
 msgid "Could not load your account."
-msgstr "No se pudo cargar tu cuenta."
+msgstr "No se pudo cargar tu cuenta. Inténtalo de nuevo."
 
 #. Key:	Api.PrivateServerDeleted
 msgctxt "Mantle,Api.PrivateServerDeleted"
 msgid "That private server has been deleted."
-msgstr "Ese servidor privado se ha eliminado."
+msgstr "Este servidor privado ha sido eliminado."
 
 #. Key:	Api.TooManySignInAttempts
 msgctxt "Mantle,Api.TooManySignInAttempts"
 msgid "Too many sign-in attempts. Try again later."
-msgstr "Demasiados intentos de inicio de sesión. Inténtalo más tarde."
+msgstr "Has superado el límite de intentos de inicio de sesión. Espera unos minutos e inténtalo de nuevo."
 
 #. Key:	Api.SomethingWentWrong
 msgctxt "Mantle,Api.SomethingWentWrong"
 msgid "Something went wrong."
-msgstr "Algo salió mal."
+msgstr "Algo salió mal. Inténtalo de nuevo."
 
 #. Key:	Api.SignInUnavailable
 msgctxt "Mantle,Api.SignInUnavailable"
 msgid "Sign-in is unavailable."
-msgstr "El inicio de sesión no está disponible."
+msgstr "No se puede iniciar sesión en este momento. Inténtalo de nuevo más tarde."
 
 #. Key:	Api.VoiceUnavailable
 msgctxt "Mantle,Api.VoiceUnavailable"
 msgid "Voice chat is temporarily unavailable."
-msgstr "El chat de voz no está disponible por el momento."
+msgstr "El chat de voz no está disponible en este momento. Inténtalo de nuevo más tarde."
 
 #. Key:	Api.WorldUnavailable
 msgctxt "Mantle,Api.WorldUnavailable"
 msgid "That world is no longer available."
-msgstr "Ese mundo ya no está disponible."
+msgstr "Este mundo ya no está disponible."
 
 #. Key:	Api.TooManyOutfits
 msgctxt "Mantle,Api.TooManyOutfits"
 msgid "At most 50 outfits can be saved."
-msgstr "Se pueden guardar como máximo 50 conjuntos."
+msgstr "Puedes guardar un máximo de 50 conjuntos."
 
 #. Key:	Api.InvalidOutfitName
 msgctxt "Mantle,Api.InvalidOutfitName"
 msgid "An outfit name is 1 to 40 characters."
-msgstr "El nombre de un conjunto debe tener de 1 a 40 caracteres."
+msgstr "El nombre del conjunto debe tener entre 1 y 40 caracteres."
 
 #. Key:	Api.Unknown
 msgctxt "Mantle,Api.Unknown"
 msgid "Something went wrong. Try again."
-msgstr "Algo salió mal. Inténtalo de nuevo."
+msgstr "Ha ocurrido un error. Inténtalo de nuevo."
 
 #. Key:	Assets.KindIn.Vehicle
 msgctxt "Mantle,Assets.KindIn.Vehicle"
@@ -191,27 +191,27 @@ msgstr "{0}+"
 #. Key:	Assets.Empty.NoMatches
 msgctxt "Mantle,Assets.Empty.NoMatches"
 msgid "No matches"
-msgstr "Sin resultados"
+msgstr "No se encontraron resultados"
 
 #. Key:	Assets.Empty.NothingMatches
 msgctxt "Mantle,Assets.Empty.NothingMatches"
 msgid "Nothing matches \"{0}\". Try other words."
-msgstr "Nada coincide con \"{0}\". Prueba con otras palabras."
+msgstr "No se encontraron resultados para \"{0}\". Prueba con otras palabras."
 
 #. Key:	Assets.Empty.NoTagMatches
 msgctxt "Mantle,Assets.Empty.NoTagMatches"
 msgid "No avatar items carry those tags. Turn a tag off to see more."
-msgstr "Ningún artículo de avatar tiene esas etiquetas. Desactiva una etiqueta para ver más."
+msgstr "No hay artículos de avatar con estas etiquetas. Desactiva alguna para ver más resultados."
 
 #. Key:	Assets.Empty.NoAvatarOwned
 msgctxt "Mantle,Assets.Empty.NoAvatarOwned"
 msgid "No avatar items owned yet"
-msgstr "Aún no tienes artículos de avatar"
+msgstr "Aún no tienes ningún artículo de avatar."
 
 #. Key:	Assets.Empty.NoAvatarOwnedDetail
 msgctxt "Mantle,Assets.Empty.NoAvatarOwnedDetail"
 msgid "Get an avatar item for wearing or for places, then use it in the Avatar editor or a place."
-msgstr "Obtén un artículo de avatar para vestirlo o para usarlo en mundos, y luego úsalo en el editor de avatar o en un mundo."
+msgstr "Consigue un artículo de avatar para equiparlo en el editor o usarlo dentro de los mundos."
 
 #. Key:	Assets.Empty.BrowseAll
 msgctxt "Mantle,Assets.Empty.BrowseAll"
@@ -231,7 +231,7 @@ msgstr "Aún no tienes {0}"
 #. Key:	Assets.Empty.GetFromAll
 msgctxt "Mantle,Assets.Empty.GetFromAll"
 msgid "Get {0} from All, then use it in Unreal: Tools > Mantle > Library > Mine."
-msgstr "Obtén {0} desde Todo y luego úsalo en Unreal: Tools > Mantle > Library > Mine."
+msgstr "Consigue {0} en Todo y úsalo desde Unreal: Tools > Mantle > Library > Mine."
 
 #. Key:	Assets.Empty.AVehicleWeaponOrScript
 msgctxt "Mantle,Assets.Empty.AVehicleWeaponOrScript"
@@ -241,12 +241,12 @@ msgstr "un vehículo, un arma o un script"
 #. Key:	Assets.ItemGone
 msgctxt "Mantle,Assets.ItemGone"
 msgid "That item isn't available any more."
-msgstr "Ese artículo ya no está disponible."
+msgstr "Este artículo ya no está disponible."
 
 #. Key:	Assets.Empty.NothingHere
 msgctxt "Mantle,Assets.Empty.NothingHere"
 msgid "Nothing here yet"
-msgstr "Aún no hay nada aquí"
+msgstr "Aún no hay nada aquí."
 
 #. Key:	Assets.Empty.NoneYet
 msgctxt "Mantle,Assets.Empty.NoneYet"
@@ -266,7 +266,7 @@ msgstr "Los artículos de pago aún no están disponibles."
 #. Key:	Assets.RetiredCantGet
 msgctxt "Mantle,Assets.RetiredCantGet"
 msgid "The creator retired this item. It can't be got any more."
-msgstr "El creador ha retirado este artículo. Ya no se puede obtener."
+msgstr "El creador ha retirado este artículo y ya no está disponible."
 
 #. Key:	Assets.ChooseUse
 msgctxt "Mantle,Assets.ChooseUse"
@@ -276,12 +276,12 @@ msgstr "Elige vestir o mundos."
 #. Key:	Assets.CouldntGet
 msgctxt "Mantle,Assets.CouldntGet"
 msgid "Couldn't get that item. Try again."
-msgstr "No se pudo obtener ese artículo. Inténtalo de nuevo."
+msgstr "No se pudo obtener este artículo. Inténtalo de nuevo."
 
 #. Key:	Assets.Use.Wear
 msgctxt "Mantle,Assets.Use.Wear"
 msgid "Wear"
-msgstr "Ponerse"
+msgstr "Equipar"
 
 #. Key:	Assets.Use.Place
 msgctxt "Mantle,Assets.Use.Place"
@@ -291,37 +291,37 @@ msgstr "Usar en mundos"
 #. Key:	Assets.Note.RetiredKeep
 msgctxt "Mantle,Assets.Note.RetiredKeep"
 msgid "The creator retired this item. You keep it."
-msgstr "El creador ha retirado este artículo. Lo conservas."
+msgstr "El creador ha retirado este artículo, pero seguirás conservándolo."
 
 #. Key:	Assets.Note.InEditor
 msgctxt "Mantle,Assets.Note.InEditor"
 msgid "In your avatar editor."
-msgstr "En tu editor de avatar."
+msgstr "En el editor de avatar"
 
 #. Key:	Assets.Note.PlacesStore
 msgctxt "Mantle,Assets.Note.PlacesStore"
 msgid "Places can store it."
-msgstr "Los mundos pueden almacenarlo."
+msgstr "Se puede guardar en los mundos."
 
 #. Key:	Assets.CouldntRemove
 msgctxt "Mantle,Assets.CouldntRemove"
 msgid "Couldn't remove that item. Try again."
-msgstr "No se pudo quitar ese artículo. Inténtalo de nuevo."
+msgstr "No se pudo quitar este artículo. Inténtalo de nuevo."
 
 #. Key:	Assets.Note.NotForWearing
 msgctxt "Mantle,Assets.Note.NotForWearing"
 msgid "The creator doesn't offer this item for wearing."
-msgstr "El creador no ofrece este artículo para vestir."
+msgstr "Este artículo no se puede equipar en el avatar."
 
 #. Key:	Assets.Note.NotForPlaces
 msgctxt "Mantle,Assets.Note.NotForPlaces"
 msgid "The creator doesn't offer this item for places."
-msgstr "El creador no ofrece este artículo para mundos."
+msgstr "Este artículo no se puede usar en los mundos."
 
 #. Key:	Assets.Note.AddsToEditor
 msgctxt "Mantle,Assets.Note.AddsToEditor"
 msgid "Adds it to your avatar editor, if the creator offers it for wearing."
-msgstr "Lo añade a tu editor de avatar, si el creador lo ofrece para vestir."
+msgstr "Lo añade a tu editor de avatar si el creador lo ha habilitado para ello.."
 
 #. Key:	Assets.Note.LetsPlacesStore
 msgctxt "Mantle,Assets.Note.LetsPlacesStore"
@@ -331,7 +331,7 @@ msgstr "Permite que los mundos que posees lo almacenen."
 #. Key:	Assets.NotInLibrary
 msgctxt "Mantle,Assets.NotInLibrary"
 msgid "That item isn't in your library."
-msgstr "Ese artículo no está en tu biblioteca."
+msgstr "Este artículo no está en tu biblioteca."
 
 #. Key:	Assets.Badge.Yours
 msgctxt "Mantle,Assets.Badge.Yours"
@@ -391,22 +391,22 @@ msgstr "¿Quitar {0}?"
 #. Key:	Assets.Confirm.PlacesUnknown
 msgctxt "Mantle,Assets.Confirm.PlacesUnknown"
 msgid "Mantle couldn't check which of your places store it. A place that stores it will refuse its next publish until you remove it from storage."
-msgstr "Mantle no pudo comprobar cuáles de tus mundos lo almacenan. Un mundo que lo almacene rechazará su próxima publicación hasta que lo quites del almacenamiento."
+msgstr "Mantle no pudo comprobar en qué mundos está guardado este artículo. Si algún mundo lo incluye, no podrás publicarlo hasta que lo quites de su almacenamiento."
 
 #. Key:	Assets.Confirm.LeavesLibrary
 msgctxt "Mantle,Assets.Confirm.LeavesLibrary"
 msgid "It leaves your library. It stays in Assets: you can get it again any time."
-msgstr "Sale de tu biblioteca. Sigue en Recursos: puedes volver a obtenerlo cuando quieras."
+msgstr "Se quitará de tu biblioteca, pero seguirá disponible en Recursos para que puedas volver a obtenerlo cuando quieras."
 
 #. Key:	Assets.Confirm.OnePlace
 msgctxt "Mantle,Assets.Confirm.OnePlace"
 msgid "Your place {0} stores this. Its next publish will refuse until you remove it from storage."
-msgstr "Tu mundo {0} lo almacena. Su próxima publicación se rechazará hasta que lo quites del almacenamiento."
+msgstr "Tu mundo {0} tiene guardado este artículo. No podrás volver a publicarlo hasta que lo quites de su almacenamiento."
 
 #. Key:	Assets.Confirm.ManyPlaces
 msgctxt "Mantle,Assets.Confirm.ManyPlaces"
 msgid "Your places {0} store this. Their next publishes will refuse until you remove it from storage."
-msgstr "Tus mundos {0} lo almacenan. Sus próximas publicaciones se rechazarán hasta que lo quites del almacenamiento."
+msgstr "Tus mundos {0} tienen guardado este artículo. No podrás volver a publicarlos hasta que lo quites de su almacenamiento."
 
 #. Key:	Assets.Side.Server
 msgctxt "Mantle,Assets.Side.Server"
@@ -431,7 +431,7 @@ msgstr "Script"
 #. Key:	Assets.UnrealHandoff
 msgctxt "Mantle,Assets.UnrealHandoff"
 msgid "Use it in Unreal: Tools > Mantle > Library > Mine"
-msgstr "Úsalo en Unreal: Tools > Mantle > Library > Mine"
+msgstr "Úsalo en Unreal desde Tools > Mantle > Library > Mine."
 
 #. Key:	Assets.Kind.Vehicles
 msgctxt "Mantle,Assets.Kind.Vehicles"
@@ -486,12 +486,12 @@ msgstr "{0}   {1}"
 #. Key:	Assets.Report
 msgctxt "Mantle,Assets.Report"
 msgid "Report this item"
-msgstr "Denunciar este artículo"
+msgstr "Denunciar artículo"
 
 #. Key:	Assets.RetiredBanner
 msgctxt "Mantle,Assets.RetiredBanner"
 msgid "The creator retired this item. Nobody new can get it, and you keep what you have."
-msgstr "El creador ha retirado este artículo. Nadie más puede obtenerlo y conservas lo que ya tienes."
+msgstr "El creador ha retirado este artículo. Ya no se puede obtener, pero conservarás las copias que ya tengas."
 
 #. Key:	Assets.UseGot
 msgctxt "Mantle,Assets.UseGot"
@@ -536,12 +536,12 @@ msgstr "{0}: próximamente"
 #. Key:	Assets.RetiredConfirm
 msgctxt "Mantle,Assets.RetiredConfirm"
 msgid "The creator retired this item, so you can't get it back once you remove it."
-msgstr "El creador ha retirado este artículo, así que no podrás recuperarlo una vez que lo quites."
+msgstr "El creador ha retirado este artículo, por lo que no podrás volver a obtenerlo si lo quitas."
 
 #. Key:	Assets.YouPublished
 msgctxt "Mantle,Assets.YouPublished"
 msgid "You published this. Manage it in Unreal: Tools > Mantle > Library."
-msgstr "Tú publicaste esto. Adminístralo en Unreal: Tools > Mantle > Library."
+msgstr "Has publicado este artículo. Adminístralo en Unreal desde Tools > Mantle > Library."
 
 #. Key:	Assets.Get
 msgctxt "Mantle,Assets.Get"
@@ -1181,12 +1181,12 @@ msgstr "Se aplicaron tus colores: {0}"
 #. Key:	Avatar.Ui.GetWear
 msgctxt "Mantle,Avatar.Ui.GetWear"
 msgid "Get & wear"
-msgstr "Obtener y ponerse"
+msgstr "Obtener y equipar"
 
 #. Key:	Avatar.Ui.Wear
 msgctxt "Mantle,Avatar.Ui.Wear"
 msgid "Wear"
-msgstr "Ponerse"
+msgstr "Equipar"
 
 #. Key:	Avatar.Ui.ChooseToEditBody
 msgctxt "Mantle,Avatar.Ui.ChooseToEditBody"
